@@ -1,0 +1,204 @@
+{
+  "name": "Canales Argentina",
+  "items": [
+    {
+      "name": "GAMAVISION",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(gamavision)/master.mpd",
+      "drmKey": "01facf7f55f24f73955a61db259f0a2c:8f5a68cb03454856644410f7323e9154"
+    },
+    {
+      "name": "TELEAMAZONAS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(teleamazonas)/master.mpd",
+      "drmKey": "e6216152de0d422093a4d33f1331f715:a8289eb205798e1ddc0bf4caefdde57c"
+    },
+    {
+      "name": "TELEVICENTRO",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(televicentro)/master.mpd",
+      "drmKey": "bf175cc990d9401cb45735149d3cc112:e9972554c1dcc50b4b4d08f8e5e49a98"
+    },
+    {
+      "name": "ECUADOR TV",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(ecuadortv)/master.mpd",
+      "drmKey": "80106dc1067949a7a5806cd821242ad6:28e2367450f20fb2e15b435fc4bad2f6"
+    },
+    {
+      "name": "ECUAVISA QUITO",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(ecuavisaquito)/master.mpd",
+      "drmKey": "60590e671cac4601ae2a8dab231d3160:7aa305f1ce1fa7436c4797f4a704eb85"
+    },
+    {
+      "name": "TC TELEVISION",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(tctelevision)/master.mpd",
+      "drmKey": "bd9d34acc6e64eeba7279bc5e23df628:6b81cbff720b2ef9d9495e24e4fa6c52"
+    },
+    {
+      "name": "RTS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(rts)/master.mpd",
+      "drmKey": "0080ef58648b497ea429969e5932dcaa:83f803ec702c9c9a2f70d856168f5408"
+    },
+    {
+      "name": "INTI",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(inti)/master.mpd",
+      "drmKey": "4a843e7359124f269c486302ba30fc77:0deab55416995b3ea4f1cf1e44b87edc"
+    },
+    {
+      "name": "WUANPLUS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(wuanplus)/master.mpd",
+      "drmKey": "ebb32e57282544ca857c0b1bfd049855:08ce96473090d5bec563ebfbc4d8a162"
+    },
+    {
+      "name": "MAKRO DIGITAL",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(makrodigital)/master.mpd",
+      "drmKey": "d42bf98cd5f741119f37de036f66c973:f9324a142ae1d43b910274fddb432cb9"
+    },
+    {
+      "name": "CANAL UNO",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(canaluno)/master.mpd",
+      "drmKey": "eff4a81e89ad49b4b92d70fb17419a25:8a524cd7dc3106181ea0f736350bca25"
+    },
+    {
+      "name": "SCANDALO",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(scandalo)/master.mpd",
+      "drmKey": "7693bac5238b475fa4f099d108113c5d:0f8f66259e62ecf969868681561fb217"
+    },
+    {
+      "name": "UBE TV",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(ubetv)/master.mpd",
+      "drmKey": "531da2c3d50f48b28f80d2a8a121b9d9:f37d9660d331a62e317159470ede59d8"
+    },
+    {
+      "name": "OTT 24/7",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(ott247)/master.mpd",
+      "drmKey": "665389198b4f4571bb7fadce737b08fc:bd115e9fca5dc97f93bc367615494812"
+    },
+    {
+      "name": "OROMAR TV",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(oromartv)/master.mpd",
+      "drmKey": "b6c02de4eccc43ccbaaa9143fcf717e5:91610fc3da4ddc868d2b412c192e0a71"
+    },
+    {
+      "name": "TELERAMA",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(telerama)/master.mpd",
+      "drmKey": "f7e2d356bd994cd2b4a33a31d8c467e3:152adae1bc08e6d97ff445cd09af1213"
+    },
+    {
+      "name": "RTU",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(rtu)/master.mpd",
+      "drmKey": "9ceb100d123f46bd937c8d6764c57171:3e266e56794b1f954fbdff8c3b468650"
+    },
+    {
+      "name": "NTN 24 HORAS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(ntn24horas)/master.mpd",
+      "drmKey": "34a62c6f14ef45ce976fe55d2dc594a6:648d7431bd877cba145640625409dd9d"
+    },
+    {
+      "name": "RCN NOVELAS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(rcnnovelas)/master.mpd",
+      "drmKey": "939ad707f2724301b2dc460d2220cbce:b05f6d4ad911ee2120182a07a424b7eb"
+    },
+    {
+      "name": "TELENOVELAS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(telenovelas)/master.mpd",
+      "drmKey": "74f8c59593fc4e75b70d6ce1d61a547c:4bc562a4413e0fc14df5563d57872eaf"
+    },
+    {
+      "name": "GOLDEN",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(golden)/master.mpd",
+      "drmKey": "70bd22cf074941e8bc54c9c79bc2775c:50eda5596be5118c8324a86030fe21cd"
+    },
+    {
+      "name": "DE PELICULAS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(depeliculas)/master.mpd",
+      "drmKey": "8017309beb8d4b598e2de97cb28e4613:19bcf8203564b8c02aeb42d3f03ca02a"
+    },
+    {
+      "name": "BITME",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(bitme)/master.mpd",
+      "drmKey": "174c6fdd333a4103b1693b09674a0f5b:33531bdc63b4e6759365af5953f1b98a"
+    },
+    {
+      "name": "UNIVISION",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(univision)/master.mpd",
+      "drmKey": "18277404ee3a49ae82ee08c751cd244f:924ede59c8a6c8ae51f757a712b61040"
+    },
+    {
+      "name": "LAS ESTRELLAS",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(canaldelasestrellas)/master.mpd",
+      "drmKey": "7ee2398ad1bd411bb2dcaa9256ab31f0:718110f045773608ac0a4f158583932a"
+    },
+    {
+      "name": "FRANCE 24",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(france24)/master.mpd",
+      "drmKey": "5acb92a2e367488696167062f49ebfaa:99826b38574375f3f404b408599c83dd"
+    },
+    {
+      "name": "DW",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(dw)/master.mpd",
+      "drmKey": "a18df8ac1ecf4fca882fd42ae412f27e:a0407f7a87430cc6a7f62e5ca8eb3f61"
+    },
+    {
+      "name": "RCN NUESTRA TELE",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(rcnnuestratele)/master.mpd",
+      "drmKey": "60d1e0e1643a44369895d1a5767091c5:45ecc8fb0632527d98b0acb0fb2b0266"
+    },
+    {
+      "name": "A LA COCINA TV",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(alacocinatv)/master.mpd",
+      "drmKey": "9ef7cc9c2c804ed0a16897e0b1483d44:a926bbef37254b945c1fe5e5449ade03"
+    },
+    {
+      "name": "BETHEL",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(bethel)/master.mpd",
+      "drmKey": "e20ee19909cb4e0291040ee2d1c939c0:7bb2d56f7152d9bb5e8b2bef8eaf3be4"
+    },
+    {
+      "name": "EWTN",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(ewtn)/master.mpd",
+      "drmKey": "0b6f27ba374e45dfa2a555436681a9e0:b329cc20577d16d999fed499a25bb7ce"
+    },
+    {
+      "name": "CRISTOVISION",
+      "image": "",
+      "url": "https://hispasat-443.fastly-latam.com/Content/DASH/Live/channel(cristovision)/master.mpd",
+      "drmKey": "4ac92bbc4e5d43c4a3000e29c9066648:0795389119d78044ea99d470d2df6cc6"
+    }
+  ]
+}
+```[cite: 1]
+
+### Detalles de la conversión
+* Se convirtieron los **32 canales** presentes en `argentina.txt` manteniendo el encabezado `"name": "Canales Argentina"` y combinando `keyId:key` en `"drmKey"`[cite: 1].
+* Como el archivo de origen no incluía logos ni campo de imagen, `"image"` quedó vacío (`""`) para que puedas rellenarlo si lo necesitas[cite: 1].
+
+¿Quieres agregar algún logo en particular o ajustar algún campo de este JSON?
