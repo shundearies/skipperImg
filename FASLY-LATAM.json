@@ -195,10 +195,3 @@
     }
   ]
 }
-```[cite: 1]
-
-### Detalles de la conversión
-* Se convirtieron los **32 canales** presentes en `argentina.txt` manteniendo el encabezado `"name": "Canales Argentina"` y combinando `keyId:key` en `"drmKey"`[cite: 1].
-* Como el archivo de origen no incluía logos ni campo de imagen, `"image"` quedó vacío (`""`) para que puedas rellenarlo si lo necesitas[cite: 1].
-
-¿Quieres agregar algún logo en particular o ajustar algún campo de este JSON?
