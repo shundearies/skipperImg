@@ -62,5 +62,13 @@
     "contrasena": "",
     "reproductor": "ReproductorFullScreen2",
     "pantalla":"SmartListScreen"
+    },
+     {
+    "nombre": "ZAPITV",
+    "logo": "https://zapitv.com/wp-content/uploads/2020/06/logo-zapi-m.png",
+    "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/ZAPI.json",
+    "contrasena": "",
+    "reproductor": "ReproductorFullScreen2",
+    "pantalla":"SmartListScreen"
     }
 ]
