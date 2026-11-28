@@ -21,10 +21,3 @@
     }
   ]
 }
-```[cite: 10]
-
-### Detalles de la conversión
-* Cada bloque de `canales` se mapeó respetando el orden y los valores exactos de `title`, `icono`, `file` y `keyId:key` que aparecen en la captura[cite: 10].
-* Las URLs largas que se partían en varias líneas por el ancho de pantalla en la captura se unieron sin espacios ni saltos de línea (`HYPERMOTION1`, `HYPERMOTION2`, `HYPERMOTION3` y `unique-tournament/54/image/dark`)[cite: 10].
-
-¿Tienes más capturas o bloques de este arreglo para ir completando el JSON?
