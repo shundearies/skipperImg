@@ -70,5 +70,13 @@
     "contrasena": "",
     "reproductor": "ReproductorFullScreen2",
     "pantalla":"SmartListScreen"
+    },
+    {
+    "nombre": "FASLY-ECUADOR",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFBO-DwZ5GGzjkQbycsPkOIxz-5eTIcjd_r7qNnztYW1bX6MvEr8Gvu_0&s=10",
+    "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/FASLY-LATAM.json",
+    "contrasena": "",
+    "reproductor": "ReproductorFullScreen2",
+    "pantalla":"SmartListScreen"
     }
 ]
