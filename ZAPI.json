@@ -1,0 +1,30 @@
+{
+  "name": "ZAPITV",
+  "items": [
+    {
+      "name": "LALIGA HYPEMOTION ES - AQ",
+      "image": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd",
+      "drmKey": "a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a"
+    },
+    {
+      "name": "LALIGA HYPEMOTION 2 ES - AQ",
+      "image": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd",
+      "drmKey": "5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f"
+    },
+    {
+      "name": "LALIGA HYPEMOTION 3 ES - AQ",
+      "image": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+      "url": "https://cache4.zapitv.com/live/eds_c2/HYPERMOTION3/dash_live_ez/HYPERMOTION3.mpd",
+      "drmKey": "504440a5e83f419c816d8c767c7f703b:59aff40e34ae89f4e3af4758f24a0d8c"
+    }
+  ]
+}
+```[cite: 10]
+
+### Detalles de la conversión
+* Cada bloque de `canales` se mapeó respetando el orden y los valores exactos de `title`, `icono`, `file` y `keyId:key` que aparecen en la captura[cite: 10].
+* Las URLs largas que se partían en varias líneas por el ancho de pantalla en la captura se unieron sin espacios ni saltos de línea (`HYPERMOTION1`, `HYPERMOTION2`, `HYPERMOTION3` y `unique-tournament/54/image/dark`)[cite: 10].
+
+¿Tienes más capturas o bloques de este arreglo para ir completando el JSON?
