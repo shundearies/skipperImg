@@ -6,13 +6,5 @@
     "contrasena": "",
     "reproductor": "inapp_webview_player2",
     "pantalla": "MpdScreenFull"
-  },
-  {
-    "nombre": "Tivyfy",
-    "logo": "https://tivify.tv/static/img/tivify/tivify-logo.png",
-    "url": "https://raw.githubusercontent.com/shundearies/skipperImg/refs/heads/main/Espa%C3%B1a.json",
-    "contrasena": "",
-    "reproductor": "ReproductorFullScreen",
-    "pantalla":"SmartListScreen"
   }
 ]
