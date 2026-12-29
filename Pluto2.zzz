@@ -9,8 +9,8 @@
   },
      {
     "nombre": "PLUTO-ESPAÑA",
-    "logo": "https://raw.githubusercontent.com/Llorchico/LG/refs/heads/main/eslg.m3u",
-    "url": "https://raw.githubusercontent.com/OwnerPlugins/pluto-tv-m3u/refs/heads/main/pluto-live-ES.m3u",
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d8/PlutoTV.png/revision/latest?cb=20240126210022",
+    "url": "https://raw.githubusercontent.com/Llorchico/LG/refs/heads/main/eslg.m3u",
     "contrasena": "",
     "reproductor": "videojs",
     "pantalla":"PantallaListaIPTV"
