@@ -81,7 +81,7 @@
     },
     {
       "name": "xtm",
-      "image": "https://i.ibb.co/LSQFzkw/espn-7B.png",
+      "image": "https://play-lh.googleusercontent.com/KcoChAlKfZS4BwKNFR-sKYmcQ4-FFWa7pXF1zGkvHj-S0uGxe1_hhlaxKDc-r9EHkITUMoClJLsrb0NUuZRw5A",
       "url": "https://cache2.zapitv.com/live/eds_c2/xtrm_hd/dash_live_ez/xtrm_hd.mpd",
       "drmKey": "8cc0d8d9ee1b41e8b1cb1fa5fc7f904c:8155299e616ffecbda6cfcf462f845de"
     },
@@ -108,6 +108,66 @@
       "image": "https://m3ukodi.com/site/logos_searchs/logo_serve.php?id=454",
       "url": "https://cache2.zapitv.com/live/eds_c2/la_sexta/dash_live_ez/la_sexta.mpd",
       "drmKey": "b18078e2d24a43c2bef2acf0ecf92962:2fe3632c7074c7bbe49611ccc750a571"
+    },
+    {
+      "name": "Acontra+ cine",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN0ycbFqQq4GJGeYCXEkwO_-dbXySCwmeohjx0SYB1jCHZueVZNOnJgGE&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/enyah1390w/out/v1/e7eb52993e674cac9f63faababf3df22/cenc.mpd",
+      "drmKey": "2040a09e994af852d1bd161370e86a29:e4aa94106a82cbcf3cb1ca54fd59e771"
+    },
+    {
+      "name": "AMC",
+      "image": "http://sunset-app.com/picons/entretenimiento/amc.jpg",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/atzreh4v7c/out/v1/911226ec26bf4f92a9f787b3e211fc53/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+      "drmKey": "47e023e0a02213717eada9bcbe8badf6:11c51a7ca3406597a75f1cb2940e8046"
+    },
+    {
+      "name": "SUDANCETV",
+      "image": "https://cdn.worldvectorlogo.com/logos/sundance-channel-1.svg",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/djatr7o8sq/out/v1/b9ae77d15eaa4bf199e531a759470dc5/cenc.mpd",
+      "drmKey": "3e0bb6546fe54a5ad371c2e784d61281:14d8b6db7e3034ad742dc2196bd1e664"
+    },
+    {
+      "name": "SOMOS",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47xp1f3yhisE_IjxpyJYnvZr8BuQ6UpNPC-p4h74F7EmMbUVVjBUTCVw&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/k9sfgempsy/out/v1/6e4175ae37c247b4b80cfd793d5a17dd/cenc.mpd",
+      "drmKey": "5dbf8f994f1fa5dd5519382c7ddf3f8d:bed54cb448c909d31c79478deaa60616"
+    },
+    {
+      "name": "VIN TV",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8utE1PVWbuT_SsDyJOf6ILa1uodyfvqZDcoQH2_DHDR-IJ4vGZtRGA1PF&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/vj617waw17/out/v1/64aea7701f014f1693af57e3ac7b3689/cenc.mpd",
+      "drmKey": "f665e85664da761d9f43db8119375cc9:3aca6d4c4302ec9e9240889dff27cafc"
+    },
+    {
+      "name": "AMC WESTER",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC6zmLiHToA523nnz1g7KvTRzFhr6PuMio52R8EzlyJg&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/kuyjtcy6mh/out/v1/4820fcb4f06d4187954fe03090307447/cenc.mpd",
+      "drmKey": "b0649935a63ade1849a022c47fdffb60:8e5d967116d0445d5c1689669b8adc31"
+    },
+    {
+      "name": "AMC LIVING",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_p-uDqbwncfmBnO6yvM8xNM7OPw-yn3dk4J2CTg5QHQp4ssYIlVnuhx4&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/bjvcxfu6f5/out/v1/a78d5d0687d34ddd9c7c77926685c760/cenc.mpd",
+      "drmKey": "b5950b52758a34ea1f5f71a908d916eb:b490f71561a1f661e795b1939a552d82"
+    },
+    {
+      "name": "AMC CRIMEM",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU_tmMr5EkqOIlx1B_by8gN8klcsnxOtaA8h7Uy-IpIC1mFDYc-lTgCAE&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/unpcb7o0f5/out/v1/a9d133bfdd2f4fc5bbe358888f6e7c3f/cenc.mpd",
+      "drmKey": "3134884a0f457910ebe71cbad6247ada:4790ad9a1bc9912b5feada178d57c0fc"
+    },
+    {
+      "name": "CANAL COCINA",
+      "image": "https://mir-s3-cdn-cf.behance.net/projects/404/21568331328673.Y3JvcCw5MDAsNzAzLDAsNDU.png",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/ulduhfsvym/out/v1/62ffe76fbf4a40ada482df60d46edab1/cenc.mpd",
+      "drmKey": "63de85cf715c4f1172d94ca23ab56977:c9e85be7ef107f49f70cecc39b5e1e78"
+    },
+    {
+      "name": "AMC BREAK",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkpu1QuPyVS4qfW98jePAfVO56JMoyCq2Pn2KBSU3HLQ&s=10",
+      "url": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/cu3miff4hw/out/v1/80a199f5bc974b64b0281896d0a49b69/cenc.mpd",
+      "drmKey": "eb8156173f3256da61faa2d17c8159ca:d9947e4600adf5cb6bcc68d69bc28d00"
     }
   ]
 }
